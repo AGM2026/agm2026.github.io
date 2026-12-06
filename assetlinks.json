@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "es.agm.portal",
+      "sha256_cert_fingerprints": [
+        "81:45:CF:E4:C4:0F:05:D2:DC:E3:88:9B:30:5D:C7:5D:3D:B3:A2:48:4B:1B:0A:35:D7:90:EA:9A:94:A3:E0:5D"
+      ]
+    }
+  }
+]
