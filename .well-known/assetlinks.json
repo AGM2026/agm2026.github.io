@@ -5,7 +5,10 @@
       "namespace": "android_app",
       "package_name": "es.agm.portal",
       "sha256_cert_fingerprints": [
-        "81:45:CF:E4:C4:0F:05:D2:DC:E3:88:9B:30:5D:C7:5D:3D:B3:A2:48:4B:1B:0A:35:D7:90:EA:9A:94:A3:E0:5D"
+        "81:45:CF:E4:C4:0F:05:D2:DC:E3:88:9B:30:5D:C7:5D:3D:B3:A2:48:4B:1B:0A:35:D7:90:EA:9A:94:A3:E0:5D",
+        "EC:45:8D:6F:3A:F2:18:59:BE:50:6B:83:7E:35:59:7F:EA:E4:73:CF:9D:DC:6C:3E:EB:32:05:6A:6D:37:6A:8B",
+        "70:86:03:00:B3:7C:C9:F9:84:B0:13:62:6A:98:23:AF:D7:1D:69:9C:C0:09:4B:CB:15:6C:B0:B2:37:21:CD:AC",
+        "D1:CC:41:C3:70:8D:65:57:8C:9F:E8:EE:0C:4E:C0:DF:71:87:5E:D1:EE:C3:69:2F:74:D2:31:69:ED:C0:06:9B"
       ]
     }
   }
